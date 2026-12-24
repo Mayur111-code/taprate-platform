@@ -1,4 +1,4 @@
-# Vistar — Local Business Growth SaaS Platform
+# TAPRATE — Local Business Growth SaaS Platform
 
 A production-ready, multi-tenant MERN SaaS platform built for local businesses across India — salons, clinics, cafes, gyms, coaching institutes, retail shops, and service providers.
 
@@ -29,13 +29,13 @@ When seeded with `npm run seed:demo`, the platform creates **5 clearly labelled 
 
 | Business | Slug | Plan | Owner Email | Password |
 |---|---|---|---|---|
-| Royal Salon | `/b/royal-salon` | Growth | `royal@demo.vistar.in` | `Demo@12345` |
-| Smile Dental Clinic | `/b/smile-dental-clinic` | Growth | `smile@demo.vistar.in` | `Demo@12345` |
-| Urban Cafe | `/b/urban-cafe` | Starter | `urban@demo.vistar.in` | `Demo@12345` |
-| Fitness Zone Gym | `/b/fitness-zone-gym` | Starter | `fitness@demo.vistar.in` | `Demo@12345` |
-| Bright Future Academy | `/b/bright-future-academy` | Free | `bright@demo.vistar.in` | `Demo@12345` |
+| Royal Salon | `/b/royal-salon` | Growth | `royal@demo.taprate.in` | `Demo@12345` |
+| Smile Dental Clinic | `/b/smile-dental-clinic` | Growth | `smile@demo.taprate.in` | `Demo@12345` |
+| Urban Cafe | `/b/urban-cafe` | Starter | `urban@demo.taprate.in` | `Demo@12345` |
+| Fitness Zone Gym | `/b/fitness-zone-gym` | Starter | `fitness@demo.taprate.in` | `Demo@12345` |
+| Bright Future Academy | `/b/bright-future-academy` | Free | `bright@demo.taprate.in` | `Demo@12345` |
 
-**Super Admin (default dev seed):** `admin@vistar.in` / `Admin@Vistar2026!` *(change via env in production)*
+**Super Admin (default dev seed):** `admin@taprate.in` / `Admin@TAPRATE2026!` *(change via env in production)*
 
 ---
 
@@ -89,7 +89,7 @@ npm run test:backend
 ### Frontend (Vercel)
 1. Import repository with Root Directory set to `frontend`.
 2. Framework preset: `Vite` (`frontend/vercel.json` handles SPA rewrites).
-3. Set `VITE_API_URL` to your deployed Render API URL (e.g., `https://vistar-api.onrender.com/api`).
+3. Set `VITE_API_URL` to your deployed Render API URL (e.g., `https://taprate-api.onrender.com/api`).
 
 ---
 

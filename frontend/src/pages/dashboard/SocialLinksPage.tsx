@@ -50,7 +50,7 @@ export function SocialLinksPage() {
 
   return (
     <form onSubmit={handleSave} className="space-y-6 max-w-3xl">
-      <SEOHead title="Social Links — Vistar" />
+      <SEOHead title="Social Links — TAPRATE" />
       <PageHeader
         title="Social Links"
         description="Every link button tracks click engagement in your analytics dashboard automatically."

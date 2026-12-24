@@ -5,7 +5,7 @@ import { SEOHead } from '@/components/common/Shared';
 export function TermsPage() {
   return (
     <MarketingLayout>
-      <SEOHead title="Terms & Conditions — Vistar" />
+      <SEOHead title="Terms & Conditions — TAPRATE" />
       <article className="mx-auto max-w-3xl px-4 sm:px-6 py-16 space-y-6 text-sm text-muted-foreground leading-relaxed">
         <div>
           <h1 className="text-3xl font-semibold tracking-tight text-foreground">Terms & Conditions</h1>
@@ -13,11 +13,11 @@ export function TermsPage() {
         </div>
         <section className="space-y-2">
           <h2 className="text-base font-semibold text-foreground">1. Acceptance of Terms</h2>
-          <p>By creating an account or using Vistar, you agree to comply with these terms and all applicable Indian laws and regulations.</p>
+          <p>By creating an account or using TAPRATE, you agree to comply with these terms and all applicable Indian laws and regulations.</p>
         </section>
         <section className="space-y-2">
           <h2 className="text-base font-semibold text-foreground">2. Google Review Policy & Anti-Gating</h2>
-          <p>Businesses must not use Vistar to suppress negative reviews, incentivize positive reviews, or restrict Google Review links solely to satisfied customers. Our platform keeps Google Review access independent of customer ratings.</p>
+          <p>Businesses must not use TAPRATE to suppress negative reviews, incentivize positive reviews, or restrict Google Review links solely to satisfied customers. Our platform keeps Google Review access independent of customer ratings.</p>
         </section>
         <section className="space-y-2">
           <h2 className="text-base font-semibold text-foreground">3. Subscriptions & Fair Use</h2>

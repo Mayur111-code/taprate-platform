@@ -31,7 +31,7 @@ export function VerifyEmailPage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-center bg-surface px-4 py-12">
-      <SEOHead title="Verify Email — Vistar" />
+      <SEOHead title="Verify Email — TAPRATE" />
       <div className="mx-auto w-full max-w-sm">
         <div className="flex justify-center mb-6">
           <Link to="/"><BrandLogo size="lg" /></Link>

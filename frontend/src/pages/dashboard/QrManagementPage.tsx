@@ -176,7 +176,7 @@ export function QrManagementPage() {
 
   return (
     <div>
-      <SEOHead title="QR Management — Vistar" />
+      <SEOHead title="QR Management — TAPRATE" />
       <PageHeader
         title="Smart QR Management"
         description="Dynamic QR codes linked to your live business hub — update anytime without reprinting."
@@ -281,7 +281,7 @@ export function QrManagementPage() {
                       onClick={() =>
                         downloadSvgAsPng(
                           svgRefs.current[qr._id],
-                          `${business?.slug || 'vistar'}-${qr.code}`,
+                          `${business?.slug || 'taprate'}-${qr.code}`,
                           1024,
                           '#FFFFFF'
                         )
@@ -295,7 +295,7 @@ export function QrManagementPage() {
                       onClick={() =>
                         downloadSvgElement(
                           svgRefs.current[qr._id],
-                          `${business?.slug || 'vistar'}-${qr.code}`
+                          `${business?.slug || 'taprate'}-${qr.code}`
                         )
                       }
                     >

@@ -66,7 +66,7 @@ export function HelpSupportPage() {
 
   return (
     <div className="space-y-6 max-w-4xl">
-      <SEOHead title="Help & Support — Vistar" />
+      <SEOHead title="Help & Support — TAPRATE" />
       <PageHeader
         title="Help & Support"
         description="Get quick help with QR printing, Google Review setup, or billing."

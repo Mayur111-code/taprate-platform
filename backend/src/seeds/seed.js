@@ -61,7 +61,7 @@ const INITIAL_PLANS = [
       'Advanced brand & button customization',
       'Full feedback dashboard with status & notes',
       '30-day engagement analytics',
-      'Remove Vistar platform branding',
+      'Remove TAPRATE platform branding',
     ],
     limits: {
       maxBusinesses: 1,
@@ -90,7 +90,7 @@ const INITIAL_PLANS = [
       'Premium customization & theme variants',
       '90-day advanced analytics & exports',
       'Complete feedback tools & internal workflow',
-      'Remove Vistar platform branding',
+      'Remove TAPRATE platform branding',
       'Priority support response',
     ],
     limits: {
@@ -137,7 +137,7 @@ async function seedPlansAndAdmin({ quiet = false } = {}) {
 
 const DEMO_BUSINESSES = [
   {
-    owner: { name: 'Rohan Deshmukh', email: 'royal@demo.vistar.in', phone: '+91 98230 11223' },
+    owner: { name: 'Rohan Deshmukh', email: 'royal@demo.taprate.in', phone: '+91 98230 11223' },
     planSlug: 'growth',
     billingCycle: 'annual',
     business: {
@@ -209,7 +209,7 @@ const DEMO_BUSINESSES = [
     dailyVolume: 22,
   },
   {
-    owner: { name: 'Dr. Ananya Mehta', email: 'smile@demo.vistar.in', phone: '+91 98201 33445' },
+    owner: { name: 'Dr. Ananya Mehta', email: 'smile@demo.taprate.in', phone: '+91 98201 33445' },
     planSlug: 'growth',
     billingCycle: 'monthly',
     business: {
@@ -269,7 +269,7 @@ const DEMO_BUSINESSES = [
     dailyVolume: 16,
   },
   {
-    owner: { name: 'Arjun Nair', email: 'urban@demo.vistar.in', phone: '+91 99001 77889' },
+    owner: { name: 'Arjun Nair', email: 'urban@demo.taprate.in', phone: '+91 99001 77889' },
     planSlug: 'starter',
     billingCycle: 'monthly',
     business: {
@@ -328,7 +328,7 @@ const DEMO_BUSINESSES = [
     dailyVolume: 26,
   },
   {
-    owner: { name: 'Vikram Pawar', email: 'fitness@demo.vistar.in', phone: '+91 94220 55667' },
+    owner: { name: 'Vikram Pawar', email: 'fitness@demo.taprate.in', phone: '+91 94220 55667' },
     planSlug: 'starter',
     billingCycle: 'annual',
     business: {
@@ -384,7 +384,7 @@ const DEMO_BUSINESSES = [
     dailyVolume: 12,
   },
   {
-    owner: { name: 'Sunita Agarwal', email: 'bright@demo.vistar.in', phone: '+91 98290 66778' },
+    owner: { name: 'Sunita Agarwal', email: 'bright@demo.taprate.in', phone: '+91 98290 66778' },
     planSlug: 'free',
     billingCycle: 'lifetime',
     business: {

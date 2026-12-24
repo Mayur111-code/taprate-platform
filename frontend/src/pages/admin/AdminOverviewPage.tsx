@@ -31,7 +31,7 @@ export function AdminOverviewPage() {
 
   return (
     <div className="space-y-6">
-      <SEOHead title="Super Admin Overview — Vistar" />
+      <SEOHead title="Super Admin Overview — TAPRATE" />
       <PageHeader title="Platform Overview" description="Live multi-tenant metrics across all registered businesses." />
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">

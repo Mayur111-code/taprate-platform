@@ -5,7 +5,7 @@ import { SEOHead } from '@/components/common/Shared';
 export function PrivacyPage() {
   return (
     <MarketingLayout>
-      <SEOHead title="Privacy Policy — Vistar" />
+      <SEOHead title="Privacy Policy — TAPRATE" />
       <article className="mx-auto max-w-3xl px-4 sm:px-6 py-16 space-y-6 text-sm text-muted-foreground leading-relaxed">
         <div>
           <h1 className="text-3xl font-semibold tracking-tight text-foreground">Privacy Policy</h1>
@@ -29,7 +29,7 @@ export function PrivacyPage() {
         </section>
         <section className="space-y-2">
           <h2 className="text-base font-semibold text-foreground">5. Contact</h2>
-          <p>For privacy requests or data deletion enquiries, contact <span className="text-foreground font-medium">support@vistar.in</span>.</p>
+          <p>For privacy requests or data deletion enquiries, contact <span className="text-foreground font-medium">support@taprate.in</span>.</p>
         </section>
       </article>
     </MarketingLayout>

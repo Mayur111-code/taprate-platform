@@ -1,8 +1,8 @@
 {
-  "name": "vistar-backend",
+  "name": "taprate-backend",
   "version": "1.0.0",
   "private": true,
-  "description": "Vistar SaaS REST API (Node.js + Express + MongoDB + Mongoose)",
+  "description": "TAPRATE SaaS REST API (Node.js + Express + MongoDB + Mongoose)",
   "main": "src/server.js",
   "type": "commonjs",
   "engines": {

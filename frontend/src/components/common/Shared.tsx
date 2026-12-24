@@ -2,20 +2,38 @@ import React from 'react';
 import { Star } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
-export function BrandLogo({ size = 'md', showTag = false }: { size?: 'sm' | 'md' | 'lg'; showTag?: boolean }) {
-  const iconSize = size === 'sm' ? 'h-6 w-6' : size === 'lg' ? 'h-8 w-8' : 'h-7 w-7';
-  const textSize = size === 'sm' ? 'text-sm' : size === 'lg' ? 'text-lg' : 'text-[15px]';
+// Official TAPRATE brand lockup (icon + wordmark). Served from /public.
+// Maintains original aspect ratio with object-contain; never stretched/cropped.
+const LOGO_SRC = '/taprate-logo.png';
+
+// Height per size variant (px): xs 28 · sm 32 · md 36 · lg 44 · xl 48
+const SIZE_HEIGHT: Record<string, string> = {
+  xs: 'h-7',
+  sm: 'h-8',
+  md: 'h-9',
+  lg: 'h-11',
+  xl: 'h-12',
+};
+
+export function BrandLogo({
+  size = 'md',
+  showTag = false,
+  className,
+}: {
+  size?: 'xs' | 'sm' | 'md' | 'lg' | 'xl';
+  showTag?: boolean;
+  className?: string;
+}) {
+  const heightClass = SIZE_HEIGHT[size] || SIZE_HEIGHT.md;
 
   return (
-    <span className="inline-flex items-center gap-2 select-none">
-      <svg className={iconSize} viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <rect width="32" height="32" rx="8" fill="#09090B" className="dark:fill-[#4F46E5]" />
-        <rect x="7" y="7" width="7" height="7" rx="1.75" stroke="#FFFFFF" strokeWidth="2" />
-        <rect x="18" y="7" width="7" height="7" rx="1.75" stroke="#FFFFFF" strokeWidth="2" />
-        <rect x="7" y="18" width="7" height="7" rx="1.75" stroke="#FFFFFF" strokeWidth="2" />
-        <path d="M18 19.5H21.5M21.5 19.5V25M21.5 19.5H25" stroke="#818CF8" className="dark:stroke-white" strokeWidth="2.2" strokeLinecap="round" />
-      </svg>
-      <span className={cn('font-semibold tracking-tight text-foreground', textSize)}>Vistar</span>
+    <span className={cn('inline-flex items-center gap-2 select-none', className)}>
+      <img
+        src={LOGO_SRC}
+        alt="TAPRATE"
+        className={cn('w-auto object-contain', heightClass)}
+        draggable={false}
+      />
       {showTag && (
         <span className="rounded-md bg-muted px-1.5 py-0.5 text-[10px] font-medium text-muted-foreground">
           SaaS
@@ -102,6 +120,7 @@ export class ErrorBoundary extends React.Component<
       return (
         <div className="min-h-screen flex items-center justify-center p-6 bg-background">
           <div className="max-w-md rounded-xl border bg-card p-6 text-center shadow-card">
+            <img src={LOGO_SRC} alt="TAPRATE" className="mx-auto mb-4 h-11 w-auto object-contain" />
             <h2 className="text-base font-semibold">Something went wrong</h2>
             <p className="mt-2 text-xs text-muted-foreground">{this.state.message || 'Please refresh the page.'}</p>
             <button

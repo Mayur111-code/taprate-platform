@@ -385,7 +385,7 @@ export function DigitalProfileView({
               rel="noreferrer"
               className="inline-flex items-center gap-1 text-[11px] text-zinc-400 hover:text-zinc-600 transition-colors"
             >
-              Powered by <span className="font-semibold text-zinc-600">Vistar</span>
+              Powered by <span className="font-semibold text-zinc-600">TAPRATE</span>
             </a>
           </div>
         )}

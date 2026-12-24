@@ -74,13 +74,13 @@ export function LoginPage() {
 
   return (
     <div className="min-h-screen grid lg:grid-cols-12 bg-background">
-      <SEOHead title="Business Sign In — Vistar" />
+      <SEOHead title="Business Sign In — TAPRATE" />
 
       {/* Left: Form Panel */}
       <div className="lg:col-span-6 flex flex-col justify-between px-6 sm:px-10 py-8">
         <div className="flex items-center justify-between">
-          <Link to="/" aria-label="Vistar Home">
-            <BrandLogo size="md" />
+          <Link to="/" aria-label="TAPRATE Home">
+            <BrandLogo size="xl" />
           </Link>
           <Link to="/register" className="text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
             Create account
@@ -187,18 +187,18 @@ export function LoginPage() {
                 size="sm"
                 className="w-full justify-between text-xs"
                 onClick={() => {
-                  setValue('email', 'royal@demo.vistar.in');
+                  setValue('email', 'royal@demo.taprate.in');
                   setValue('password', 'Demo@12345');
                 }}
               >
                 <span>Fill Royal Salon Demo Owner</span>
-                <span className="text-muted-foreground font-mono text-[10px]">royal@demo.vistar.in</span>
+                <span className="text-muted-foreground font-mono text-[10px]">royal@demo.taprate.in</span>
               </Button>
             </div>
           )}
 
           <p className="mt-6 text-center text-xs text-muted-foreground">
-            New to Vistar?{' '}
+            New to TAPRATE?{' '}
             <Link to="/register" className="font-medium text-foreground hover:underline">
               Start free in 5 minutes
             </Link>
@@ -207,7 +207,7 @@ export function LoginPage() {
 
         <div className="flex items-center justify-between text-[11px] text-muted-foreground">
           <span>Google Review Policy Compliant</span>
-          <span>© {new Date().getFullYear()} Vistar</span>
+          <span>© {new Date().getFullYear()} TAPRATE</span>
         </div>
       </div>
 

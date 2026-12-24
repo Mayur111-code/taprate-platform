@@ -35,11 +35,11 @@ export function ScanTrendChart({
       <ResponsiveContainer>
         <AreaChart data={data} margin={{ top: 8, right: 8, left: -18, bottom: 0 }}>
           <defs>
-            <linearGradient id="vistarScansGrad" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id="taprateScansGrad" x1="0" y1="0" x2="0" y2="1">
               <stop offset="5%" stopColor="#4F46E5" stopOpacity={0.18} />
               <stop offset="95%" stopColor="#4F46E5" stopOpacity={0} />
             </linearGradient>
-            <linearGradient id="vistarViewsGrad" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id="taprateViewsGrad" x1="0" y1="0" x2="0" y2="1">
               <stop offset="5%" stopColor="#71717A" stopOpacity={0.12} />
               <stop offset="95%" stopColor="#71717A" stopOpacity={0} />
             </linearGradient>
@@ -65,7 +65,7 @@ export function ScanTrendChart({
             name="QR Scans"
             stroke="#4F46E5"
             strokeWidth={2}
-            fill="url(#vistarScansGrad)"
+            fill="url(#taprateScansGrad)"
           />
           <Area
             type="monotone"
@@ -74,7 +74,7 @@ export function ScanTrendChart({
             stroke="#71717A"
             strokeWidth={1.6}
             strokeDasharray="4 3"
-            fill="url(#vistarViewsGrad)"
+            fill="url(#taprateViewsGrad)"
           />
         </AreaChart>
       </ResponsiveContainer>

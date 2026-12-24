@@ -98,7 +98,7 @@ export function printQrStand({
             <p>${subtitle}</p>
             <div class="loc">
               <span>Placement: ${qrLabel}</span>
-              <span>${showBranding ? 'Powered by Vistar' : ''}</span>
+              <span>${showBranding ? 'Powered by TAPRATE' : ''}</span>
             </div>
           </div>
         </div>

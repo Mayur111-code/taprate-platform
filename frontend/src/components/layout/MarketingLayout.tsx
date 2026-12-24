@@ -44,8 +44,8 @@ export function MarketingNavbar() {
     >
       <div className="mx-auto flex h-15 py-2.5 max-w-6xl items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-8">
-          <Link to="/" aria-label="Vistar Home" className="shrink-0">
-            <BrandLogo />
+          <Link to="/" aria-label="TAPRATE Home" className="shrink-0">
+            <BrandLogo className="[&_img]:h-7 sm:[&_img]:h-9" />
           </Link>
           <nav className="hidden md:flex items-center gap-0.5">
             {NAV_LINKS.map((item) => (
@@ -235,7 +235,7 @@ export function MarketingFooter() {
         </div>
 
         <div className="mt-12 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground">
-          <span>© {new Date().getFullYear()} Vistar Technologies · vistar.in</span>
+          <span>© {new Date().getFullYear()} TAPRATE Technologies · taprate.in</span>
           <div className="flex items-center gap-4">
             <span>All pricing in INR (₹)</span>
             <span className="h-1 w-1 rounded-full bg-border" />
