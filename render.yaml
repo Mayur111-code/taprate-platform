@@ -3,14 +3,16 @@ services:
     name: taprate-api
     runtime: node
     rootDir: backend
+    # No build step: plain Node.js + Express app, no compile/webpack/tsc.
+    # Running "npm run build" here fails with 'Missing script: "build"' — do not add one.
     buildCommand: npm install
     startCommand: npm start
-    healthCheckPath: /health
+    # Lightweight, DB-free liveness endpoint (exact app body, no external deps).
+    healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
-      - key: PORT
-        value: 5000
+      # PORT is injected by Render (do NOT hardcode it; the app reads process.env.PORT).
       - key: USE_IN_MEMORY_DB
         value: "false"
       - key: ALLOW_DEV_SEED_ON_BOOT
