@@ -75,6 +75,16 @@ app.get('/health', (req, res) => {
   });
 });
 
+// Lightweight liveness endpoint, served before the rate limiter so that
+// monitoring / uptime probes always get a fast, static response. Must stay
+// free of any network or database calls.
+app.get('/api/health', (req, res) => {
+  res.json({
+    success: true,
+    message: `${env.APP_NAME} API is running`,
+  });
+});
+
 app.use('/api', apiLimiter, routes);
 
 app.use(notFoundHandler);
