@@ -1,0 +1,15 @@
+module.exports = {
+  User: require('./User'),
+  Business: require('./Business'),
+  Plan: require('./Plan'),
+  Subscription: require('./Subscription'),
+  QrCode: require('./QrCode'),
+  Feedback: require('./Feedback'),
+  AnalyticsEvent: require('./AnalyticsEvent'),
+  Service: require('./Service'),
+  SupportTicket: require('./SupportTicket'),
+  Notification: require('./Notification'),
+  PasswordReset: require('./PasswordReset'),
+  EmailVerification: require('./EmailVerification'),
+  AuditLog: require('./AuditLog'),
+};

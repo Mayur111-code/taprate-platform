@@ -1,0 +1,15 @@
+{
+  "name": "vistar-saas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vistar — Multi-tenant Local Business Growth SaaS Platform for India",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "seed:plans": "npm --prefix backend run seed:plans",
+    "seed:demo": "npm --prefix backend run seed:demo",
+    "test:backend": "npm --prefix backend test"
+  }
+}
