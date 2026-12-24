@@ -73,7 +73,7 @@ export function OverviewPage() {
 
   return (
     <div>
-      <SEOHead title="Dashboard Overview — Vistar" />
+      <SEOHead title="Dashboard Overview — TAPRATE" />
       <PageHeader
         title={`Overview${business ? ` · ${business.name}` : ''}`}
         description="Real-time engagement metrics from your smart QR codes and digital business profile."

@@ -44,7 +44,7 @@ export function AnalyticsPage() {
 
   return (
     <div className="space-y-6">
-      <SEOHead title="Analytics — Vistar" />
+      <SEOHead title="Analytics — TAPRATE" />
       <PageHeader
         title="Business Analytics"
         description="Privacy-conscious engagement metrics using rotating hashed sessions and deduplicated events."

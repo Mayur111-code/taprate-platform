@@ -108,7 +108,7 @@ export function OnboardingPage() {
 
   return (
     <div className="min-h-screen bg-surface flex flex-col">
-      <SEOHead title="Setup Your Business — Vistar" />
+      <SEOHead title="Setup Your Business — TAPRATE" />
 
       <header className="border-b border-border bg-card">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 h-14 flex items-center justify-between">

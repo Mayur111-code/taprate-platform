@@ -12,12 +12,12 @@ import clinicImg from '@/assets/dental-clinic.jpg';
 export function AboutPage() {
   return (
     <MarketingLayout>
-      <SEOHead title="About — Vistar" description="Helping Indian local businesses build trust and understand customer engagement." />
+      <SEOHead title="About — TAPRATE" description="Helping Indian local businesses build trust and understand customer engagement." />
       <section className="relative overflow-hidden border-b border-border">
         <AmbientBackdrop />
         <div className="mx-auto max-w-5xl px-4 sm:px-6 py-16 md:py-20">
           <Reveal className="max-w-3xl">
-            <Badge variant="primary" className="mb-3">About Vistar</Badge>
+            <Badge variant="primary" className="mb-3">About TAPRATE</Badge>
             <h1 className="text-3xl sm:text-5xl font-semibold tracking-[-0.035em] leading-[1.08]">
               Software designed with respect for local businesses.
             </h1>
@@ -25,7 +25,7 @@ export function AboutPage() {
               Millions of salons, dental clinics, cafes, gyms, and coaching centres across India rely on word of mouth and walk-in trust. Yet most digital tools are either bloated enterprise suites or barebones QR generators that stop working the moment a phone number changes.
             </p>
             <p className="mt-3 text-sm sm:text-[15px] text-muted-foreground leading-relaxed">
-              Vistar combines a fast digital business profile, dynamic smart QR codes, ethical customer feedback collection, and clear analytics — in a single workspace any business owner can run in minutes.
+              TAPRATE combines a fast digital business profile, dynamic smart QR codes, ethical customer feedback collection, and clear analytics — in a single workspace any business owner can run in minutes.
             </p>
           </Reveal>
 

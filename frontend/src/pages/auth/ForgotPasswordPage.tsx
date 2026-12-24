@@ -26,7 +26,7 @@ export function ForgotPasswordPage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-center bg-surface px-4 py-12">
-      <SEOHead title="Forgot Password — Vistar" />
+      <SEOHead title="Forgot Password — TAPRATE" />
       <div className="mx-auto w-full max-w-sm">
         <div className="flex justify-center mb-6">
           <Link to="/"><BrandLogo size="lg" /></Link>

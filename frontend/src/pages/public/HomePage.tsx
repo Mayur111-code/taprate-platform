@@ -143,14 +143,14 @@ const CATEGORIES = [
 ];
 
 const COMPARISON_ROWS = [
-  { feature: 'Edit phone, timings & prices without reprinting', paper: false, basic: false, vistar: true },
-  { feature: 'Mobile digital business profile (/b/your-name)', paper: false, basic: false, vistar: true },
-  { feature: 'One-tap WhatsApp, call, directions & Instagram', paper: false, basic: false, vistar: true },
-  { feature: 'Multiple location QR codes (reception, tables, billing)', paper: false, basic: false, vistar: true },
-  { feature: 'Private customer feedback inbox', paper: false, basic: false, vistar: true },
-  { feature: 'Policy-compliant independent Google Review CTA', paper: false, basic: false, vistar: true },
-  { feature: 'Daily scan & click analytics dashboard', paper: false, basic: false, vistar: true },
-  { feature: 'A5 printable counter stand export', paper: false, basic: true, vistar: true },
+  { feature: 'Edit phone, timings & prices without reprinting', paper: false, basic: false, taprate: true },
+  { feature: 'Mobile digital business profile (/b/your-name)', paper: false, basic: false, taprate: true },
+  { feature: 'One-tap WhatsApp, call, directions & Instagram', paper: false, basic: false, taprate: true },
+  { feature: 'Multiple location QR codes (reception, tables, billing)', paper: false, basic: false, taprate: true },
+  { feature: 'Private customer feedback inbox', paper: false, basic: false, taprate: true },
+  { feature: 'Policy-compliant independent Google Review CTA', paper: false, basic: false, taprate: true },
+  { feature: 'Daily scan & click analytics dashboard', paper: false, basic: false, taprate: true },
+  { feature: 'A5 printable counter stand export', paper: false, basic: true, taprate: true },
 ];
 
 const STORIES = [
@@ -185,12 +185,12 @@ const STORIES = [
 
 const FAQS = [
   {
-    q: 'Do I need technical skills to set up Vistar?',
+    q: 'Do I need technical skills to set up TAPRATE?',
     a: 'Not at all. Our guided 6-step setup walks you through entering your business info, hours, social links, services, and optional Google Review link in under 5 minutes. Your smart QR codes are generated automatically.',
   },
   {
     q: 'Do I have to reprint my QR code if my phone number or services change?',
-    a: 'Never. Every Vistar QR code is dynamic and points to your hosted digital business profile. Update prices, timings, offers, or WhatsApp anytime and existing printed stands immediately reflect the change.',
+    a: 'Never. Every TAPRATE QR code is dynamic and points to your hosted digital business profile. Update prices, timings, offers, or WhatsApp anytime and existing printed stands immediately reflect the change.',
   },
   {
     q: 'How does the Google Review integration comply with Google policy?',
@@ -221,7 +221,7 @@ export function HomePage() {
   const [copiedCode, setCopiedCode] = useState(false);
 
   const activeDemo = DEMO_PROFILES[activeDemoIdx];
-  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://vistar.in';
+  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://taprate.in';
   const qrUrl = `${origin}/q/${activeDemo.qrCode}`;
 
   useEffect(() => {
@@ -246,7 +246,7 @@ export function HomePage() {
   return (
     <MarketingLayout>
       <SEOHead
-        title="Vistar — Digital Business Identity, Smart QR & Growth Platform"
+        title="TAPRATE — Digital Business Identity, Smart QR & Growth Platform"
         description="Turn every counter scan into WhatsApp chats, verified feedback, and clear analytics. Built for local businesses across India with zero review gating."
       />
 
@@ -341,7 +341,7 @@ export function HomePage() {
                   <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-surface">
                     <img
                       src={cafeStandImg}
-                      alt="Minimalist frosted acrylic Vistar QR stand on a stone cafe counter"
+                      alt="Minimalist frosted acrylic TAPRATE QR stand on a stone cafe counter"
                       loading="eager"
                       className="h-full w-full object-cover"
                     />
@@ -780,7 +780,7 @@ export function HomePage() {
                   <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                 </div>
                 <div className="rounded-md border border-border bg-background px-3 py-0.5 text-[11px] font-mono text-muted-foreground">
-                  vistar.in/dashboard
+                  taprate.in/dashboard
                 </div>
                 <span className="text-[10px] font-medium text-muted-foreground">Sample preview</span>
               </div>
@@ -873,7 +873,7 @@ export function HomePage() {
             Tailored for every neighbourhood storefront.
           </h2>
           <p className="mt-3 text-sm sm:text-[15px] text-muted-foreground">
-            Whether customers wait in a salon chair, cafe booth, or clinic lobby, Vistar fits naturally onto any counter.
+            Whether customers wait in a salon chair, cafe booth, or clinic lobby, TAPRATE fits naturally onto any counter.
           </p>
         </Reveal>
 
@@ -902,7 +902,7 @@ export function HomePage() {
       <section className="border-y border-border bg-surface/50">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 py-20 md:py-24">
           <Reveal className="text-center max-w-xl mx-auto mb-12">
-            <Badge variant="secondary" className="mb-3">Why Vistar</Badge>
+            <Badge variant="secondary" className="mb-3">Why TAPRATE</Badge>
             <h2 className="text-3xl font-semibold tracking-[-0.03em] text-foreground">
               More than a static black-and-white QR square.
             </h2>
@@ -917,7 +917,7 @@ export function HomePage() {
                     <th className="py-3.5 px-4 text-xs font-medium text-muted-foreground text-center">Printed Cards</th>
                     <th className="py-3.5 px-4 text-xs font-medium text-muted-foreground text-center">Static QR Tools</th>
                     <th className="py-3.5 px-5 text-xs font-semibold text-primary text-center bg-primary/[0.04]">
-                      Vistar
+                      TAPRATE
                     </th>
                   </tr>
                 </thead>
@@ -1048,7 +1048,7 @@ export function HomePage() {
             <div>
               <Badge variant="secondary" className="mb-3">Live Demo Showcases</Badge>
               <h2 className="text-3xl font-semibold tracking-[-0.03em] text-foreground">
-                See Vistar in real-world spaces.
+                See TAPRATE in real-world spaces.
               </h2>
             </div>
             <p className="text-xs text-muted-foreground max-w-xs">

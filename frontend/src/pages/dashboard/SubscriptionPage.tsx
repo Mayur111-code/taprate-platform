@@ -110,7 +110,7 @@ export function SubscriptionPage() {
 
   return (
     <div className="space-y-6">
-      <SEOHead title="Subscription & Billing — Vistar" />
+      <SEOHead title="Subscription & Billing — TAPRATE" />
       <PageHeader
         title="Subscription & Plans"
         description="Manage your plan quota, renewal dates, and payment history."

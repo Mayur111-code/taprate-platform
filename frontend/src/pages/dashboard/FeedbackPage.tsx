@@ -95,7 +95,7 @@ export function FeedbackPage() {
 
   return (
     <div className="space-y-6">
-      <SEOHead title="Customer Feedback — Vistar" />
+      <SEOHead title="Customer Feedback — TAPRATE" />
       <PageHeader
         title="Customer Feedback"
         description="Private inbox visible only to your authorized business team."

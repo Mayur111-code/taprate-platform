@@ -76,7 +76,7 @@ const FEATURES = [
 export function FeaturesPage() {
   return (
     <MarketingLayout>
-      <SEOHead title="Features — Vistar" description="Explore Smart QR codes, Digital Business Profiles, Feedback Hub, and Analytics." />
+      <SEOHead title="Features — TAPRATE" description="Explore Smart QR codes, Digital Business Profiles, Feedback Hub, and Analytics." />
       <section className="relative overflow-hidden border-b border-border">
         <AmbientBackdrop />
         <div className="mx-auto max-w-6xl px-4 sm:px-6 pt-16 pb-16 md:py-20">

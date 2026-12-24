@@ -70,7 +70,7 @@ export function SettingsPage() {
 
   return (
     <div className="space-y-6 max-w-3xl">
-      <SEOHead title="Account Settings — Vistar" />
+      <SEOHead title="Account Settings — TAPRATE" />
       <PageHeader title="Settings" description="Manage your personal account, security, and notification preferences." />
 
       <Card>

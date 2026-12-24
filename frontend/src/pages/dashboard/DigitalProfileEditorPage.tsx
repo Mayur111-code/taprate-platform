@@ -62,7 +62,7 @@ export function DigitalProfileEditorPage() {
 
   return (
     <div>
-      <SEOHead title="Digital Profile Editor — Vistar" />
+      <SEOHead title="Digital Profile Editor — TAPRATE" />
       <PageHeader
         title="Digital Profile Editor"
         description="Customize how your public business hub looks on customer phones with live preview."
@@ -185,12 +185,12 @@ export function DigitalProfileEditorPage() {
               <div className="flex items-center justify-between rounded-lg border border-border p-3.5">
                 <div>
                   <p className="text-xs font-semibold flex items-center gap-1.5">
-                    Remove “Powered by Vistar” branding
+                    Remove “Powered by TAPRATE” branding
                     {limits && !limits.removeBranding && <Lock className="h-3 w-3 text-muted-foreground" />}
                   </p>
                   <p className="text-[11px] text-muted-foreground mt-0.5">
                     {limits?.removeBranding
-                      ? 'Hide Vistar attribution from your public profile and printed QR stands.'
+                      ? 'Hide TAPRATE attribution from your public profile and printed QR stands.'
                       : 'Available on Starter and Growth plans.'}
                   </p>
                 </div>

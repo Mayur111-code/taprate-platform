@@ -56,7 +56,7 @@ export function MyBusinessPage() {
 
   return (
     <form onSubmit={handleSave} className="space-y-6">
-      <SEOHead title="My Business — Vistar" />
+      <SEOHead title="My Business — TAPRATE" />
       <PageHeader
         title="My Business"
         description="Update your core details, location, Google Review URL, and opening hours."

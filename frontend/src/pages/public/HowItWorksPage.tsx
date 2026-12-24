@@ -38,7 +38,7 @@ const STEPS = [
 export function HowItWorksPage() {
   return (
     <MarketingLayout>
-      <SEOHead title="How It Works — Vistar" description="Go from signup to printable smart QR stand in 4 simple steps." />
+      <SEOHead title="How It Works — TAPRATE" description="Go from signup to printable smart QR stand in 4 simple steps." />
       <section className="relative overflow-hidden border-b border-border">
         <AmbientBackdrop />
         <div className="mx-auto max-w-5xl px-4 sm:px-6 pt-16 pb-14 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">

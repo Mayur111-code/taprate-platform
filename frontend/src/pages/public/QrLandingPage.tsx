@@ -116,7 +116,7 @@ export function QrLandingPage() {
         <h1 className="text-lg font-semibold text-zinc-900">QR Code Unavailable</h1>
         <p className="mt-1.5 text-xs text-zinc-500 max-w-xs">{errorMsg}</p>
         <Link to="/" className="mt-4 text-xs font-medium text-indigo-600 hover:underline">
-          Visit Vistar
+          Visit TAPRATE
         </Link>
       </div>
     );
@@ -352,7 +352,7 @@ export function QrLandingPage() {
 
       {!business.branding?.hidePlatformBranding && (
         <p className="mt-4 text-[11px] text-zinc-400">
-          Powered by <Link to="/" className="font-medium text-zinc-600 hover:underline">Vistar</Link>
+          Powered by <Link to="/" className="font-medium text-zinc-600 hover:underline">TAPRATE</Link>
         </p>
       )}
     </div>

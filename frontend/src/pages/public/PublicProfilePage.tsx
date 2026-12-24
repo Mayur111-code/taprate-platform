@@ -105,7 +105,7 @@ export function PublicProfilePage() {
         <p className="mt-1 text-xs text-zinc-500 max-w-sm">{errorMsg}</p>
         <Link to="/" className="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-indigo-600 hover:underline">
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to Vistar
+          Back to TAPRATE
         </Link>
       </div>
     );
@@ -116,7 +116,7 @@ export function PublicProfilePage() {
   return (
     <div className="min-h-screen bg-zinc-100/70 sm:py-4">
       <SEOHead
-        title={`${business.name} — ${business.category} | Vistar`}
+        title={`${business.name} — ${business.category} | TAPRATE`}
         description={business.tagline || business.description || `Connect with ${business.name}.`}
       />
 

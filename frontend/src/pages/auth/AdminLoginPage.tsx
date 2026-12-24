@@ -66,7 +66,7 @@ export function AdminLoginPage() {
 
   return (
     <div className="min-h-screen relative flex flex-col justify-between bg-[#09090B] text-zinc-100 px-4 py-8 overflow-hidden">
-      <SEOHead title="Super Admin Portal — Vistar" />
+      <SEOHead title="Super Admin Portal — TAPRATE" />
 
       {/* Subtle architectural dark grid backdrop */}
       <div
@@ -87,7 +87,7 @@ export function AdminLoginPage() {
       <header className="relative z-10 mx-auto flex w-full max-w-5xl items-center justify-between">
         <Link to="/" className="inline-flex items-center gap-2 text-xs text-zinc-400 hover:text-zinc-100 transition-colors">
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to Vistar
+          Back to TAPRATE
         </Link>
         <div className="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900/80 px-3 py-1 text-[11px] font-medium text-zinc-300">
           <Lock className="h-3 w-3 text-indigo-400" />
@@ -108,7 +108,7 @@ export function AdminLoginPage() {
             </div>
             <div className="flex items-center gap-2 mb-1">
               <span className="[&_*]:text-zinc-100">
-                <BrandLogo size="sm" />
+                <BrandLogo size="lg" />
               </span>
               <span className="rounded-md border border-zinc-700 bg-zinc-900 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-300">
                 Admin
@@ -204,7 +204,7 @@ export function AdminLoginPage() {
       </main>
 
       <footer className="relative z-10 mx-auto w-full max-w-5xl text-center text-[11px] text-zinc-600">
-        Role-based access control verified server-side · Vistar Platform Administration
+        Role-based access control verified server-side · TAPRATE Platform Administration
       </footer>
     </div>
   );

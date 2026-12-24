@@ -115,7 +115,7 @@ export function ServicesPage() {
 
   return (
     <div>
-      <SEOHead title="Services & Pricing — Vistar" />
+      <SEOHead title="Services & Pricing — TAPRATE" />
       <PageHeader
         title="Services & Pricing"
         description="Display your menu, treatments, memberships, or courses cleanly on your digital profile."

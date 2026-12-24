@@ -34,7 +34,7 @@ export function ContactPage() {
 
   return (
     <MarketingLayout>
-      <SEOHead title="Contact — Vistar" description="Get in touch with the Vistar team." />
+      <SEOHead title="Contact — TAPRATE" description="Get in touch with the TAPRATE team." />
       <section className="mx-auto max-w-5xl px-4 sm:px-6 py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
           <div className="md:col-span-5 space-y-5">
@@ -46,7 +46,7 @@ export function ContactPage() {
             <div className="space-y-3 pt-2 text-xs text-muted-foreground">
               <div className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 text-foreground" />
-                <span>support@vistar.in</span>
+                <span>support@taprate.in</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <MapPin className="h-4 w-4 text-foreground" />

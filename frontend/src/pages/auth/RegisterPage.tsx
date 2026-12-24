@@ -63,12 +63,12 @@ export function RegisterPage() {
 
   return (
     <div className="min-h-screen grid lg:grid-cols-12 bg-background">
-      <SEOHead title="Start Free — Vistar" />
+      <SEOHead title="Start Free — TAPRATE" />
 
       <div className="lg:col-span-6 flex flex-col justify-between px-6 sm:px-10 py-8">
         <div className="flex items-center justify-between">
-          <Link to="/" aria-label="Vistar Home">
-            <BrandLogo size="md" />
+          <Link to="/" aria-label="TAPRATE Home">
+            <BrandLogo size="xl" />
           </Link>
           <Link to="/login" className="text-xs font-medium text-muted-foreground hover:text-foreground transition-colors">
             Sign in
@@ -168,7 +168,7 @@ export function RegisterPage() {
             <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
             No credit card required
           </span>
-          <span>© {new Date().getFullYear()} Vistar</span>
+          <span>© {new Date().getFullYear()} TAPRATE</span>
         </div>
       </div>
 

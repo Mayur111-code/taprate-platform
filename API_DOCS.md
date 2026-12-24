@@ -1,4 +1,4 @@
-# Vistar REST API Documentation
+# TAPRATE REST API Documentation
 
 Base URL: `/api`  
 Health Check: `GET /health`  

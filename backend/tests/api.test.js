@@ -48,7 +48,7 @@ test.after(async () => {
   if (ms) await ms.stop();
 });
 
-test('Complete Vistar API security, multi-tenancy, QR, feedback & billing flow', async (t) => {
+test('Complete TAPRATE API security, multi-tenancy, QR, feedback & billing flow', async (t) => {
   let ownerAToken = '';
   let ownerBToken = '';
   let adminToken = '';
@@ -219,8 +219,8 @@ test('Complete Vistar API security, multi-tenancy, QR, feedback & billing flow',
   });
 
   await t.test('9. Separate Super Admin auth portal, strict RBAC & audit logging works', async () => {
-    const adminEmail = process.env.SEED_ADMIN_EMAIL || 'admin@vistar.in';
-    const adminPassword = process.env.SEED_ADMIN_PASSWORD || 'Admin@Vistar2026!';
+    const adminEmail = process.env.SEED_ADMIN_EMAIL || 'admin@taprate.in';
+    const adminPassword = process.env.SEED_ADMIN_PASSWORD || 'Admin@TAPRATE2026!';
 
     // Admin must NOT sign in via normal business portal
     const wrongPortal = await req('POST', '/api/auth/login', {
