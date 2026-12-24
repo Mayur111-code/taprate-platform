@@ -50,11 +50,25 @@ export async function apiRequest<T = any>(path: string, options: RequestOptions 
     headers['Content-Type'] = 'application/json';
   }
 
-  const res = await fetch(`${API_BASE}${path.startsWith('/') ? path : `/${path}`}`, {
-    method,
-    headers,
-    body: isFormData ? (body as FormData) : body !== undefined ? JSON.stringify(body) : undefined,
-  });
+  const url = `${API_BASE}${path.startsWith('/') ? path : `/${path}`}`;
+
+  let res: Response;
+  try {
+    res = await fetch(url, {
+      method,
+      headers,
+      body: isFormData ? (body as FormData) : body !== undefined ? JSON.stringify(body) : undefined,
+    });
+  } catch {
+    // Network-level failure: backend unreachable, wrong VITE_API_URL, or the
+    // browser blocked the cross-origin request (CORS). The raw TypeError is
+    // unhelpful, so surface an actionable message instead.
+    throw new ApiError(
+      `Cannot reach the TAPRATE API (${url}). Check that VITE_API_URL points to your backend (e.g. https://your-backend.vercel.app/api) and that the frontend's origin is listed in the backend's CORS_ORIGINS.`,
+      0,
+      'NETWORK_ERROR'
+    );
+  }
 
   const payload = await res.json().catch(() => ({}));
 
