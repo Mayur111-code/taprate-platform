@@ -81,10 +81,13 @@ npm run test:backend
 ## Production Deployment
 
 ### Backend (Render)
-1. Deploy `render.yaml` or create a Node Web Service with `rootDir: backend`.
-2. Build: `npm install`, Start: `npm start`.
-3. Configure `NODE_ENV=production`, `MONGODB_URI` (Atlas), `JWT_SECRET`, `ANALYTICS_HASH_SALT`, `FRONTEND_URL`, `PUBLIC_QR_BASE_URL`, `CORS_ORIGINS`, ImageKit, SMTP, and Razorpay environment variables.
-4. Run `npm run seed:plans` once against MongoDB Atlas. Never run demo seeding in production.
+1. Deploy `render.yaml` (or create a Node Web Service with Root Directory `backend` and runtime Node.js).
+2. Build Command: `npm install` — do **not** use `npm run build`; there is no build script (the app is plain Node.js + Express with no compile step) and a `build` script will fail with `Missing script: "build"`.
+3. Start Command: `npm start` (entry point `backend/src/server.js`).
+4. Health check path: `/api/health` (lightweight liveness, no DB dependency; expected body `{"success": true, "message": "TAPRATE API is running"}`).
+5. Let Render inject `PORT` — do not hardcode it. `process.env.PORT` is read by the app (default 5000 locally).
+6. Configure `NODE_ENV=production`, `MONGODB_URI` (Atlas), `JWT_SECRET` (≥32 chars), `ANALYTICS_HASH_SALT`, `FRONTEND_URL`, `PUBLIC_QR_BASE_URL`, `CORS_ORIGINS` (comma-separated frontend origins), ImageKit, SMTP, Razorpay, and `SEED_ADMIN_PASSWORD` environment variables. `ALLOW_DEV_SEED_ON_BOOT` and `USE_IN_MEMORY_DB` must be false.
+7. Run `npm run seed:plans` once against MongoDB Atlas (or rely on the boot-time plan seed). Never run demo seeding in production.
 
 ### Frontend (Vercel)
 1. Import repository with Root Directory set to `frontend`.
